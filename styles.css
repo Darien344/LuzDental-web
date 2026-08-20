@@ -1,0 +1,334 @@
+/* ============================================
+   LUZDENTAL - ESTILOS PRINCIPALES
+   ============================================ */
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a2a4f;
+            background-color: #ffffff;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, #0a5c8e, #1e88e5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .logo h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #0a5c8e;
+        }
+
+        .logo p {
+            font-size: 0.7rem;
+            color: #5a7d9a;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #1a2a4f;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #1e88e5;
+        }
+
+        .btn-cita {
+            background: #0a5c8e;
+            color: white !important;
+            padding: 8px 20px;
+            border-radius: 30px;
+        }
+
+        .btn-cita:hover {
+            background: #084c73;
+        }
+
+        .menu-icon {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        /* Botón WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 32px;
+            line-height: 60px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 99;
+            transition: 0.2s;
+        }
+        .whatsapp-float:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #e8f2fa 0%, #cde1f0 100%);
+            padding: 60px 0;
+        }
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+        .hero-text {
+            flex: 1;
+        }
+        .hero-text h2 {
+            font-size: 2.5rem;
+            color: #0a5c8e;
+            margin-bottom: 20px;
+        }
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+        .btn {
+            display: inline-block;
+            background: #0a5c8e;
+            color: white;
+            padding: 12px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #084c73;
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #0a5c8e;
+            color: #0a5c8e;
+        }
+        .btn-outline:hover {
+            background: #0a5c8e;
+            color: white;
+        }
+        .hero-img {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-img img {
+            max-width: 100%;
+            border-radius: 28px;
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.15);
+        }
+
+        /* Secciones */
+        section {
+            padding: 70px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            color: #0a5c8e;
+            position: relative;
+        }
+        .section-title:after {
+            content: '';
+            width: 70px;
+            height: 4px;
+            background: #1e88e5;
+            display: block;
+            margin: 12px auto 0;
+            border-radius: 3px;
+        }
+
+        /* Servicios - Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .service-card {
+            background: #f5f9fe;
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #e0ecf9;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        }
+        .service-card i {
+            font-size: 48px;
+            color: #1e88e5;
+            margin-bottom: 20px;
+        }
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #0a5c8e;
+        }
+
+        /* Contacto */
+        .contact-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .contact-form {
+            flex: 1;
+            background: #f5f9fe;
+            padding: 30px;
+            border-radius: 24px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 20px;
+            border: 1px solid #cde1f0;
+            border-radius: 16px;
+            font-family: inherit;
+        }
+        .contact-form button {
+            width: 100%;
+        }
+        .map-container {
+            flex: 1;
+            border-radius: 24px;
+            overflow: hidden;
+            min-height: 350px;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            min-height: 350px;
+        }
+        .contact-info {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .contact-info i {
+            font-size: 24px;
+            color: #1e88e5;
+            margin-right: 8px;
+        }
+
+        /* Accesos rápidos */
+        .quick-access {
+            background: linear-gradient(135deg, #e8f2fa, #d4e6f5);
+            border-radius: 28px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+        .quick-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            background: #0a2e44;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .menu-icon {
+                display: block;
+            }
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                background: white;
+                width: 100%;
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 0;
+                gap: 25px;
+                transition: 0.3s;
+                box-shadow: 0 15px 20px rgba(0,0,0,0.05);
+            }
+            .nav-links.active {
+                left: 0;
+            }
+            .hero-text h2 {
+                font-size: 1.8rem;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
